@@ -31,7 +31,7 @@ __all__ = [
 ]
 
 
-class PrawcoreException(Exception):  # ruff:ignore[error-suffix-on-exception-name]
+class PrawcoreException(Exception):  # ruff:ignore[exception-class-without-error-suffix]
     """Base exception class for exceptions that occur within this package."""
 
 
