@@ -73,5 +73,5 @@ class Requestor:
         """Issue the HTTP request capturing any errors that may occur."""
         try:
             return self._http.request(*args, timeout=timeout or self.timeout, **kwargs)
-        except Exception as exc:  # ruff:ignore[blind-except]
+        except Exception as exc:  # ruff:ignore[catch-exception-or-base-exception]
             raise RequestException(exc, args, kwargs) from None
